@@ -1,0 +1,148 @@
+{
+ "parts": [
+  "pr_s0",
+  "pr_s1",
+  "pr_s2"
+ ],
+ "sessions": [
+  {
+   "session": "indy_20160622_01",
+   "Footprint": 4059480,
+   "ConnectionSparsity": 0.0,
+   "R2": 0.824776291847229,
+   "ActivationSparsity": 0.7618604266931498,
+   "SynapticOperations": {
+    "Effective_MACs": 850549.5448265471,
+    "Effective_ACs": 0.0,
+    "Dense": 1026633.765972353
+   }
+  },
+  {
+   "session": "indy_20160630_01",
+   "Footprint": 4059480,
+   "ConnectionSparsity": 0.0,
+   "R2": 0.6677857637405396,
+   "ActivationSparsity": 0.7549181424172687,
+   "SynapticOperations": {
+    "Effective_MACs": 847478.0590447116,
+    "Effective_ACs": 0.0,
+    "Dense": 1026751.4043408659
+   }
+  },
+  {
+   "session": "indy_20170131_02",
+   "Footprint": 4059480,
+   "ConnectionSparsity": 0.0,
+   "R2": 0.7752065658569336,
+   "ActivationSparsity": 0.7507831339369718,
+   "SynapticOperations": {
+    "Effective_MACs": 854300.0377619157,
+    "Effective_ACs": 0.0,
+    "Dense": 1025255.994473866
+   }
+  },
+  {
+   "session": "loco_20170210_03",
+   "Footprint": 4511064,
+   "ConnectionSparsity": 0.0,
+   "R2": 0.685206413269043,
+   "ActivationSparsity": 0.751054091301332,
+   "SynapticOperations": {
+    "Effective_MACs": 964819.6704205896,
+    "Effective_ACs": 0.0,
+    "Dense": 1139446.726060562
+   }
+  },
+  {
+   "session": "loco_20170215_02",
+   "Footprint": 4511064,
+   "ConnectionSparsity": 0.0,
+   "R2": 0.5712496042251587,
+   "ActivationSparsity": 0.7503856821973601,
+   "SynapticOperations": {
+    "Effective_MACs": 965275.3428015208,
+    "Effective_ACs": 0.0,
+    "Dense": 1139804.9457909246
+   }
+  },
+  {
+   "session": "loco_20170301_05",
+   "Footprint": 4511064,
+   "ConnectionSparsity": 0.0,
+   "R2": 0.7589597702026367,
+   "ActivationSparsity": 0.750117096625185,
+   "SynapticOperations": {
+    "Effective_MACs": 964571.2679784575,
+    "Effective_ACs": 0.0,
+    "Dense": 1138901.3881516422
+   }
+  }
+ ],
+ "mean": {
+  "R2": 0.7138640681902567,
+  "Footprint": 4285272.0,
+  "ConnectionSparsity": 0.0,
+  "ActivationSparsity": 0.7531864288618779,
+  "SynapticOperations.Effective_MACs": 907832.3204722904,
+  "SynapticOperations.Effective_ACs": 0.0,
+  "SynapticOperations.Dense": 1082799.0374650357
+ },
+ "harness": "neurobench 2.3.0, unmodified Benchmark; its metric, model, loader and benchmark files are identical in neurobench 2.4.0, the version of requirements.txt",
+ "settings": "PrimateReaching with the leaderboard settings (num_steps 1, train_ratio 0.5, 4 ms bins, no biological delay, remove_segments_inactive False); test blocks fed in order in batches of 8,192 bins; the k-winner refiner added with add_activation_module",
+ "environment": {
+  "python": "3.14.4",
+  "torch": "2.15.0",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "device": "CPU",
+  "threads": 4
+ },
+ "harness_count_note": "SynapticOperations counts Linear-layer operations per test bin, including the 256 context rows recomputed at each 8,192-bin batch boundary",
+ "own_work_per_bin_three_decoders": {
+  "linear_effective_macs": 843391.3418373968,
+  "race_macs": 159120.0,
+  "front_end_ops": 1296.0,
+  "norm_and_select_ops": 15264.0,
+  "total_ops": 1019071.3418373968
+ },
+ "outside_harness_layers": [
+  {
+   "operation": "race scores q.k and value delivery with the clock add and softmax (matmuls outside Linear layers)",
+   "per_bin": 159120.0
+  },
+  {
+   "operation": "trace updates of the front end",
+   "per_bin": 1296.0
+  },
+  {
+   "operation": "layer normalization and k-winner selection",
+   "per_bin": 15264.0
+  }
+ ],
+ "per_session_own_work": [
+  {
+   "session": "indy_20160622_01",
+   "total_ops": 978157.7663038156
+  },
+  {
+   "session": "indy_20160630_01",
+   "total_ops": 973748.6369085291
+  },
+  {
+   "session": "indy_20170131_02",
+   "total_ops": 978508.6309002994
+  },
+  {
+   "session": "loco_20170210_03",
+   "total_ops": 1060793.507288524
+  },
+  {
+   "session": "loco_20170215_02",
+   "total_ops": 1061069.1786717535
+  },
+  {
+   "session": "loco_20170301_05",
+   "total_ops": 1062150.3309514592
+  }
+ ]
+}

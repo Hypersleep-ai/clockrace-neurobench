@@ -1,0 +1,6 @@
+# Python 3.14.4; the versions of the recorded runs
+torch==2.15.0
+numpy==2.5.4
+scipy==1.18.1
+# NeuroBench harness: the recorded runs used 2.3.0; 2.4.0 has the same metrics, loaders and examples for these tasks
+neurobench==2.4.0

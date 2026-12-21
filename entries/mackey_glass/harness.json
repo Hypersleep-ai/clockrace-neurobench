@@ -1,0 +1,425 @@
+{
+ "source": "mg17",
+ "tau": 17,
+ "mode": "s16n0.003",
+ "repeats": [
+  {
+   "repeat": 0,
+   "Footprint": 420324,
+   "ConnectionSparsity": 0.0,
+   "SMAPE": 11.487345083745309,
+   "ActivationSparsity": 0.7526858728304406,
+   "SynapticOperations": {
+    "Effective_MACs": 1292066.816,
+    "Effective_ACs": 0.0,
+    "Dense": 1587640.32
+   }
+  },
+  {
+   "repeat": 1,
+   "Footprint": 420324,
+   "ConnectionSparsity": 0.0,
+   "SMAPE": 9.92976354249444,
+   "ActivationSparsity": 0.7522905975328216,
+   "SynapticOperations": {
+    "Effective_MACs": 1292222.0373333334,
+    "Effective_ACs": 0.0,
+    "Dense": 1587640.32
+   }
+  },
+  {
+   "repeat": 2,
+   "Footprint": 420324,
+   "ConnectionSparsity": 0.0,
+   "SMAPE": 10.062718967592385,
+   "ActivationSparsity": 0.7527392208708834,
+   "SynapticOperations": {
+    "Effective_MACs": 1292045.8666666667,
+    "Effective_ACs": 0.0,
+    "Dense": 1587640.32
+   }
+  },
+  {
+   "repeat": 3,
+   "Footprint": 420324,
+   "ConnectionSparsity": 0.0,
+   "SMAPE": 16.334273946756834,
+   "ActivationSparsity": 0.7515100429044281,
+   "SynapticOperations": {
+    "Effective_MACs": 1292528.5546666668,
+    "Effective_ACs": 0.0,
+    "Dense": 1587640.32
+   }
+  },
+  {
+   "repeat": 4,
+   "Footprint": 420324,
+   "ConnectionSparsity": 0.0,
+   "SMAPE": 11.576734536807548,
+   "ActivationSparsity": 0.7516800829926013,
+   "SynapticOperations": {
+    "Effective_MACs": 1292461.7813333333,
+    "Effective_ACs": 0.0,
+    "Dense": 1587640.32
+   }
+  },
+  {
+   "repeat": 5,
+   "Footprint": 420324,
+   "ConnectionSparsity": 0.0,
+   "SMAPE": 10.959533200533635,
+   "ActivationSparsity": 0.7523619817743104,
+   "SynapticOperations": {
+    "Effective_MACs": 1292194.0053333333,
+    "Effective_ACs": 0.0,
+    "Dense": 1587640.32
+   }
+  },
+  {
+   "repeat": 6,
+   "Footprint": 420324,
+   "ConnectionSparsity": 0.0,
+   "SMAPE": 11.45065036058057,
+   "ActivationSparsity": 0.7524841064127169,
+   "SynapticOperations": {
+    "Effective_MACs": 1292146.048,
+    "Effective_ACs": 0.0,
+    "Dense": 1587640.32
+   }
+  },
+  {
+   "repeat": 7,
+   "Footprint": 420324,
+   "ConnectionSparsity": 0.0,
+   "SMAPE": 8.809469975634643,
+   "ActivationSparsity": 0.7524769353930241,
+   "SynapticOperations": {
+    "Effective_MACs": 1292148.864,
+    "Effective_ACs": 0.0,
+    "Dense": 1587640.32
+   }
+  },
+  {
+   "repeat": 8,
+   "Footprint": 420324,
+   "ConnectionSparsity": 0.0,
+   "SMAPE": 8.317067227361793,
+   "ActivationSparsity": 0.7514932018733311,
+   "SynapticOperations": {
+    "Effective_MACs": 1292535.168,
+    "Effective_ACs": 0.0,
+    "Dense": 1587640.32
+   }
+  },
+  {
+   "repeat": 9,
+   "Footprint": 420324,
+   "ConnectionSparsity": 0.0,
+   "SMAPE": 20.474826416532846,
+   "ActivationSparsity": 0.7535711678070761,
+   "SynapticOperations": {
+    "Effective_MACs": 1291719.168,
+    "Effective_ACs": 0.0,
+    "Dense": 1587640.32
+   }
+  },
+  {
+   "repeat": 10,
+   "Footprint": 420324,
+   "ConnectionSparsity": 0.0,
+   "SMAPE": 10.338111218795778,
+   "ActivationSparsity": 0.7528028908336115,
+   "SynapticOperations": {
+    "Effective_MACs": 1292020.864,
+    "Effective_ACs": 0.0,
+    "Dense": 1587640.32
+   }
+  },
+  {
+   "repeat": 11,
+   "Footprint": 420324,
+   "ConnectionSparsity": 0.0,
+   "SMAPE": 8.537089414009554,
+   "ActivationSparsity": 0.7536531999262907,
+   "SynapticOperations": {
+    "Effective_MACs": 1291686.9546666667,
+    "Effective_ACs": 0.0,
+    "Dense": 1587640.32
+   }
+  },
+  {
+   "repeat": 12,
+   "Footprint": 420324,
+   "ConnectionSparsity": 0.0,
+   "SMAPE": 10.59050313475478,
+   "ActivationSparsity": 0.7537958597574543,
+   "SynapticOperations": {
+    "Effective_MACs": 1291630.9333333333,
+    "Effective_ACs": 0.0,
+    "Dense": 1587640.32
+   }
+  },
+  {
+   "repeat": 13,
+   "Footprint": 420324,
+   "ConnectionSparsity": 0.0,
+   "SMAPE": 8.4436664848001,
+   "ActivationSparsity": 0.7523424244478748,
+   "SynapticOperations": {
+    "Effective_MACs": 1292201.6853333334,
+    "Effective_ACs": 0.0,
+    "Dense": 1587640.32
+   }
+  },
+  {
+   "repeat": 14,
+   "Footprint": 420324,
+   "ConnectionSparsity": 0.0,
+   "SMAPE": 9.25081103098002,
+   "ActivationSparsity": 0.7515525257635179,
+   "SynapticOperations": {
+    "Effective_MACs": 1292511.872,
+    "Effective_ACs": 0.0,
+    "Dense": 1587640.32
+   }
+  },
+  {
+   "repeat": 15,
+   "Footprint": 420324,
+   "ConnectionSparsity": 0.0,
+   "SMAPE": 9.395458343450406,
+   "ActivationSparsity": 0.7525872169837561,
+   "SynapticOperations": {
+    "Effective_MACs": 1292105.5573333334,
+    "Effective_ACs": 0.0,
+    "Dense": 1587640.32
+   }
+  },
+  {
+   "repeat": 16,
+   "Footprint": 420324,
+   "ConnectionSparsity": 0.0,
+   "SMAPE": 8.144163770713707,
+   "ActivationSparsity": 0.7525936274407544,
+   "SynapticOperations": {
+    "Effective_MACs": 1292103.04,
+    "Effective_ACs": 0.0,
+    "Dense": 1587640.32
+   }
+  },
+  {
+   "repeat": 17,
+   "Footprint": 420324,
+   "ConnectionSparsity": 0.0,
+   "SMAPE": 11.649009915965376,
+   "ActivationSparsity": 0.7530933171311749,
+   "SynapticOperations": {
+    "Effective_MACs": 1291906.816,
+    "Effective_ACs": 0.0,
+    "Dense": 1587640.32
+   }
+  },
+  {
+   "repeat": 18,
+   "Footprint": 420324,
+   "ConnectionSparsity": 0.0,
+   "SMAPE": 9.640998193131805,
+   "ActivationSparsity": 0.7520196199098799,
+   "SynapticOperations": {
+    "Effective_MACs": 1292328.448,
+    "Effective_ACs": 0.0,
+    "Dense": 1587640.32
+   }
+  },
+  {
+   "repeat": 19,
+   "Footprint": 420324,
+   "ConnectionSparsity": 0.0,
+   "SMAPE": 9.06899586206816,
+   "ActivationSparsity": 0.7524854102344793,
+   "SynapticOperations": {
+    "Effective_MACs": 1292145.536,
+    "Effective_ACs": 0.0,
+    "Dense": 1587640.32
+   }
+  },
+  {
+   "repeat": 20,
+   "Footprint": 420324,
+   "ConnectionSparsity": 0.0,
+   "SMAPE": 9.548544194683735,
+   "ActivationSparsity": 0.7534562141883623,
+   "SynapticOperations": {
+    "Effective_MACs": 1291764.3093333333,
+    "Effective_ACs": 0.0,
+    "Dense": 1587640.32
+   }
+  },
+  {
+   "repeat": 21,
+   "Footprint": 420324,
+   "ConnectionSparsity": 0.0,
+   "SMAPE": 13.0502984374946,
+   "ActivationSparsity": 0.7522606096322875,
+   "SynapticOperations": {
+    "Effective_MACs": 1292233.8133333332,
+    "Effective_ACs": 0.0,
+    "Dense": 1587640.32
+   }
+  },
+  {
+   "repeat": 22,
+   "Footprint": 420324,
+   "ConnectionSparsity": 0.0,
+   "SMAPE": 13.492647667055657,
+   "ActivationSparsity": 0.7528437439154985,
+   "SynapticOperations": {
+    "Effective_MACs": 1292004.8213333334,
+    "Effective_ACs": 0.0,
+    "Dense": 1587640.32
+   }
+  },
+  {
+   "repeat": 23,
+   "Footprint": 420324,
+   "ConnectionSparsity": 0.0,
+   "SMAPE": 14.105954291463584,
+   "ActivationSparsity": 0.7524456436707276,
+   "SynapticOperations": {
+    "Effective_MACs": 1292161.152,
+    "Effective_ACs": 0.0,
+    "Dense": 1587640.32
+   }
+  },
+  {
+   "repeat": 24,
+   "Footprint": 420324,
+   "ConnectionSparsity": 0.0,
+   "SMAPE": 16.242943248376456,
+   "ActivationSparsity": 0.7524491205287606,
+   "SynapticOperations": {
+    "Effective_MACs": 1292159.7866666666,
+    "Effective_ACs": 0.0,
+    "Dense": 1587640.32
+   }
+  },
+  {
+   "repeat": 25,
+   "Footprint": 420324,
+   "ConnectionSparsity": 0.0,
+   "SMAPE": 13.61520995302847,
+   "ActivationSparsity": 0.7534490431686693,
+   "SynapticOperations": {
+    "Effective_MACs": 1291767.1253333334,
+    "Effective_ACs": 0.0,
+    "Dense": 1587640.32
+   }
+  },
+  {
+   "repeat": 26,
+   "Footprint": 420324,
+   "ConnectionSparsity": 0.0,
+   "SMAPE": 16.69649854694501,
+   "ActivationSparsity": 0.7542967446178238,
+   "SynapticOperations": {
+    "Effective_MACs": 1291434.24,
+    "Effective_ACs": 0.0,
+    "Dense": 1587640.32
+   }
+  },
+  {
+   "repeat": 27,
+   "Footprint": 420324,
+   "ConnectionSparsity": 0.0,
+   "SMAPE": 14.71774956121498,
+   "ActivationSparsity": 0.7528182107393191,
+   "SynapticOperations": {
+    "Effective_MACs": 1292014.848,
+    "Effective_ACs": 0.0,
+    "Dense": 1587640.32
+   }
+  },
+  {
+   "repeat": 28,
+   "Footprint": 420324,
+   "ConnectionSparsity": 0.0,
+   "SMAPE": 11.777383374318022,
+   "ActivationSparsity": 0.7525349554614486,
+   "SynapticOperations": {
+    "Effective_MACs": 1292126.08,
+    "Effective_ACs": 0.0,
+    "Dense": 1587640.32
+   }
+  },
+  {
+   "repeat": 29,
+   "Footprint": 420324,
+   "ConnectionSparsity": 0.0,
+   "SMAPE": 9.872333835290728,
+   "ActivationSparsity": 0.7535677996008567,
+   "SynapticOperations": {
+    "Effective_MACs": 1291720.4906666668,
+    "Effective_ACs": 0.0,
+    "Dense": 1587640.32
+   }
+  }
+ ],
+ "mean": {
+  "SMAPE": 11.586025124552695,
+  "ConnectionSparsity": 0.0,
+  "ActivationSparsity": 0.7526780462781394,
+  "SynapticOperations.Effective_MACs": 1292069.889422222,
+  "SynapticOperations.Effective_ACs": 0.0,
+  "SynapticOperations.Dense": 1587640.32,
+  "Footprint": 420324
+ },
+ "harness": "neurobench 2.3.0, unmodified Benchmark; its metric, model, loader and benchmark files are identical in neurobench 2.4.0, the version of requirements.txt",
+ "settings": "MackeyGlass with the official mg_17.npy, start offsets of 0.5 Lyapunov times, bin_window 1, and the metric list of the official LSTM example; the k-winner refiner added with add_activation_module",
+ "environment": {
+  "python": "3.14.4",
+  "torch": "2.15.0",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "device": "CPU",
+  "threads": 1
+ },
+ "warm_pass": "the teacher-forced pass over x[0..750] (the training inputs and the first test input) runs before Benchmark.run on copies of the forecasters that the harness does not see, as the official LSTM example runs lstm(train_data) before Benchmark.run; inside Benchmark.run the model reads the first test input and then its own forecasts",
+ "own_work_per_point": {
+  "streams": 48,
+  "linear_effective_macs": 1294848.0,
+  "race_macs": 307200.0,
+  "other_ops": 139248.0,
+  "total_ops": 1741296.0,
+  "footprint_bytes_with_stream_state": 1601892
+ },
+ "own_work_per_forecaster_step": {
+  "linear_effective_macs": 26976.0,
+  "race_macs": 6400.0,
+  "softmax_ops": 1200.0,
+  "front_end_ops": 5.0,
+  "norm_and_select_ops": 1696.0,
+  "total_ops": 36277.0,
+  "state_floats": 6154
+ },
+ "outside_harness_layers": [
+  {
+   "operation": "race scores q.k and value delivery (matmuls outside Linear layers)",
+   "per_point": 307200.0
+  },
+  {
+   "operation": "softmax over each head race (exp, clock add, normalization)",
+   "per_point": 57600.0
+  },
+  {
+   "operation": "trace and tap updates of the front end; increment add",
+   "per_point": 240.0
+  },
+  {
+   "operation": "layer normalization and k-winner selection",
+   "per_point": 81408.0
+  },
+  {
+   "operation": "Gaussian feedback noise of the 48 streams (one draw per stream and step)"
+  }
+ ]
+}
